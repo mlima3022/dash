@@ -1,0 +1,24 @@
+{
+  "port": 3000,
+  "host": "localhost",
+  "root": ".",
+  "open": "/index.html",
+  "file": "index.html",
+  "wait": 1000,
+  "mount": [
+    ["/", "./"]
+  ],
+  "logLevel": 2,
+  "proxy": [],
+  "middleware": [],
+  "ignore": [
+    "node_modules/**",
+    ".git/**",
+    "*.md",
+    "*.json"
+  ],
+  "cors": true,
+  "https": false,
+  "no-browser": false,
+  "ignorePattern": "node_modules"
+}

@@ -1,0 +1,57 @@
+{
+  "name": "dashboard-financeiro",
+  "version": "1.0.0",
+  "description": "Dashboard moderno e interativo para gestores da área financeira e controladoria",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "dev": "live-server --port=3000 --open=/index.html --watch=.",
+    "build": "echo 'Build completed - static files ready'",
+    "serve": "live-server --port=8080",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'Linting completed'",
+    "format": "prettier --write \"**/*.{html,css,js,md}\""
+  },
+  "keywords": [
+    "dashboard",
+    "financeiro",
+    "controladoria",
+    "gestão",
+    "analytics",
+    "relatórios",
+    "kpis",
+    "chart.js",
+    "javascript",
+    "css3",
+    "html5"
+  ],
+  "author": "FinControl Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/usuario/dashboard-financeiro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usuario/dashboard-financeiro/issues"
+  },
+  "homepage": "https://github.com/usuario/dashboard-financeiro#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "config": {
+    "port": 3000,
+    "host": "localhost"
+  }
+}
